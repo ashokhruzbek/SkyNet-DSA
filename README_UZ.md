@@ -1,58 +1,58 @@
-# 🚀 SkyNet-DSA Loyihasi - Ma'lumotlar Tuzilmasi va Algoritmlar
+#  SkyNet-DSA Loyihasi - Ma'lumotlar Tuzilmasi va Algoritmlar
 
-## 📖 Loyihani Qanday Ishlantirish?
+##  Loyihani Qanday Ishlantirish?
 
 ### Bosqichma-bosqich Demo Qilish:
 ```bash
 node main.js
 ```
 
-Bu buyruq barcha ma'lumotlar tuzilmasini step-by-step tushuntiradi! ⏸️
+Bu buyruq barcha ma'lumotlar tuzilmasini step-by-step tushuntiradi! ️
 
 ---
 
-## 📚 8 Ta Asosiy Ma'lumotlar Tuzilmasi
+##  8 Ta Asosiy Ma'lumotlar Tuzilmasi
 
-### 1️⃣ STEK (Stack) - Oxirgi Kirgan Birinchi Chiqadi (LIFO)
+### 1️ STEK (Stack) - Oxirgi Kirgan Birinchi Chiqadi (LIFO)
 ```javascript
 const Stack = require('./stack/Stack');
 const stek = new Stack();
 
-stek.push(10);    // ➕ 10 ni qo'shimiz
-stek.push(20);    // ➕ 20 ni qo'shimiz
-console.log(stek.pop());  // ❌ 20 chiqadi (oxirgi kirgan)
+stek.push(10);    //  10 ni qo'shimiz
+stek.push(20);    //  20 ni qo'shimiz
+console.log(stek.pop());  //  20 chiqadi (oxirgi kirgan)
 ```
 **Qo'llash joyları:** Brauzer back tugmasi, UNDO funksiyasi, recursive funksiyalar
 
 ---
 
-### 2️⃣ NAVBAT (Queue) - Birinchi Kirgan Birinchi Chiqadi (FIFO)
+### 2️ NAVBAT (Queue) - Birinchi Kirgan Birinchi Chiqadi (FIFO)
 ```javascript
 const Queue = require('./queue/Queue');
 const navbat = new Queue();
 
-navbat.enqueue('1-shaxs');    // 👤 Birinchi qatnovchi
-navbat.enqueue('2-shaxs');    // 👤 Ikkinchi qatnovchi
-console.log(navbat.dequeue()); // ✅ '1-shaxs' chiqadi (birinchi kirgan)
+navbat.enqueue('1-shaxs');    //  Birinchi qatnovchi
+navbat.enqueue('2-shaxs');    //  Ikkinchi qatnovchi
+console.log(navbat.dequeue()); //  '1-shaxs' chiqadi (birinchi kirgan)
 ```
 **Qo'llash joyları:** Chop qilish navbati, Kasalar qabuli, Bank xizmatlari
 
 ---
 
-### 3️⃣ USTUNLIK NAVBATI (Priority Queue)
+### 3️ USTUNLIK NAVBATI (Priority Queue)
 ```javascript
 const PriorityQueue = require('./queue/PriorityQueue');
 const pq = new PriorityQueue();
 
-pq.enqueue('Bemor A', 3);    // 👨‍⚕️ Oddiy (3)
-pq.enqueue('Bemor B', 1);    // 🚨 FAVQULODDA (1) - BIRINCHI OLINADI!
-pq.enqueue('Bemor C', 2);    // ⚠️ O'rta (2)
+pq.enqueue('Bemor A', 3);    // ‍️ Oddiy (3)
+pq.enqueue('Bemor B', 1);    //  FAVQULODDA (1) - BIRINCHI OLINADI!
+pq.enqueue('Bemor C', 2);    // ️ O'rta (2)
 ```
 **Qo'llash joyları:** Hospital kasallarni qabuli, Task Manager-da muhim ishlarni bosh qilish
 
 ---
 
-### 4️⃣ BINDIR QIDIRUV DARAXTI (BST - Binary Search Tree)
+### 4️ BINDIR QIDIRUV DARAXTI (BST - Binary Search Tree)
 ```javascript
 const BST = require('./tree/BST');
 const daraxti = new BST();
@@ -68,7 +68,7 @@ console.log(daraxti.search(30)); // true
 
 ---
 
-### 5️⃣ XESH JADVALI (Hash Table)
+### 5️ XESH JADVALI (Hash Table)
 ```javascript
 const HashTable = require('./hashing/HashTable');
 const jadvali = new HashTable();
@@ -83,7 +83,7 @@ console.log(jadvali.keys());       // ['ism', 'yosh']
 
 ---
 
-### 6️⃣ GRAF (Graph)
+### 6️ GRAF (Graph)
 ```javascript
 const Graph = require('./graph/Graph');
 const graf = new Graph();
@@ -96,7 +96,7 @@ graf.addEdge('Toshkent', 'Xiva', 4);  // 4 km masofa
 
 ---
 
-### 7️⃣ DIJKSTRA ALGORITMI - Eng Qisqa Yo'l
+### 7️ DIJKSTRA ALGORITMI - Eng Qisqa Yo'l
 ```javascript
 const Dijkstra = require('./graph/Dijkstra');
 
@@ -110,21 +110,21 @@ console.log('Masofa:', distances);
 
 ---
 
-### 8️⃣ PRIM va KRUSKAL - Minimal Tarmaq (MST)
+### 8️ PRIM va KRUSKAL - Minimal Tarmaq (MST)
 ```javascript
 const Prim = require('./graph/Prim');
 const primNatija = Prim.primMST(graf);
 
 console.log('Jami xarajat:', primNatija.totalWeight);
 ```
-**Qo'llash joyları:** 
+**Qo'llash joyları:**
 - Internet tarmaqini minimum xarajat bilan qurish
 - Elektr tarqatish tarmaqalari
 - Telekommunikatsiya tarmaqalari
 
 ---
 
-## 🧪 Alohida Komponentlarni Sinovdan O'tkazish
+##  Alohida Komponentlarni Sinovdan O'tkazish
 
 ### Stack Test:
 ```bash
@@ -160,7 +160,7 @@ console.log('In-order:', b.inOrder());
 
 ---
 
-## 📊 Loyiha Tuzilishi
+##  Loyiha Tuzilishi
 
 ```
 d:\SkyNet-DSA\
@@ -184,7 +184,7 @@ d:\SkyNet-DSA\
 
 ---
 
-## 💡 Qaysi Algoritm Qachon Kerak?
+##  Qaysi Algoritm Qachon Kerak?
 
 | Ma'lumot | Vazifasi | Murakkabligi | Qo'llash |
 |---------|---------|-------------|---------|
@@ -198,19 +198,19 @@ d:\SkyNet-DSA\
 
 ---
 
-## 🎓 O'rganish Ketma-ketligi
+##  O'rganish Ketma-ketligi
 
-1. ✅ **Stack** - Eng oddiy, LIFO mantiq
-2. ✅ **Queue** - FIFO mantiq
-3. ✅ **BST** - Tree tushunchasini bilib olish
-4. ✅ **Hash Table** - Key-value ma'lumotlar
-5. ✅ **Graph** - Bog'liq ma'lumotlar
-6. ✅ **Dijkstra** - Yol topish
-7. ✅ **Prim/Kruskal** - Optimal tarmaq
+1.  **Stack** - Eng oddiy, LIFO mantiq
+2.  **Queue** - FIFO mantiq
+3.  **BST** - Tree tushunchasini bilib olish
+4.  **Hash Table** - Key-value ma'lumotlar
+5.  **Graph** - Bog'liq ma'lumotlar
+6.  **Dijkstra** - Yol topish
+7.  **Prim/Kruskal** - Optimal tarmaq
 
 ---
 
-## 🚀 Qo'shimcha Tavsiyalar
+##  Qo'shimcha Tavsiyalar
 
 ### Fayllarni o'zgartirib ko'ring:
 ```bash
@@ -234,9 +234,9 @@ tasks.enqueue('Dokumentatsiya', 2);   // O'rta
 
 ---
 
-## ✅ Tugallandi!
+##  Tugallandi!
 
-Endi siz barcha asosiy data structures va algoritmlarni bilib oldingiz! 🎉
+Endi siz barcha asosiy data structures va algoritmlarni bilib oldingiz!
 
 Keyingi qadamlar:
 - [ ] Dynamic Programming o'rganing
@@ -244,4 +244,4 @@ Keyingi qadamlar:
 - [ ] Sorting Algorithms o'rganing
 - [ ] Real loyihada qo'llang!
 
-**Muvaffaqiyotli bo'ling!** 🚀
+**Muvaffaqiyotli bo'ling!**
